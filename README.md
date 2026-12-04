@@ -1,7 +1,5 @@
 # Financial News Sentiment Analyzer
 
-Deep learning final project by Karan Hemen Gohil and Varun Chowdary Mandadapu, Master of Data Analytics, University of Illinois Springfield.
-
 The project classifies sentences from financial news as **negative**, **neutral** or **positive** from an investor's point of view. It compares a TF-IDF baseline, four neural networks trained from scratch in Keras, a fine-tuned pretrained BERT, and a zero-shot large language model (Qwen2.5-1.5B-Instruct). The best model, fine-tuned BERT, runs in a Gradio app that shows the predicted sentiment and the probability of each class.
 
 Everything is in one Google Colab notebook: `Financial_News_Sentiment_DeepLearning_Final_Project.ipynb`.
@@ -10,7 +8,7 @@ Everything is in one Google Colab notebook: `Financial_News_Sentiment_DeepLearni
 
 [Financial PhraseBank](https://huggingface.co/datasets/takala/financial_phrasebank) (Malo et al., 2014): sentences from English financial news about companies listed on the Helsinki Stock Exchange, labeled by 16 annotators with finance backgrounds.
 
-- We use the 50% agreement file: 4,846 sentences, 4,838 after removing 8 duplicates.
+- Use the 50% agreement file: 4,846 sentences, 4,838 after removing 8 duplicates.
 - The classes are imbalanced: about 59% neutral, 28% positive and 12% negative.
 - Stratified 70/15/15 split with seed 42: 3,386 train, 726 validation and 726 test sentences.
 - The notebook downloads the zip file directly, so no manual download is needed.
